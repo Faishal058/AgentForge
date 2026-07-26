@@ -148,8 +148,3 @@ node tests/e2e_suite.js
 | Fonts | Outfit, Inter, JetBrains Mono |
 | Icons | Lucide React |
 
----
-
-## 📄 License
-
-MIT © 2026 AgentForge
