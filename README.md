@@ -2,7 +2,7 @@
 
 > **AI Agent Builder Platform** — Build, configure, deploy and test production-ready AI agents in 6 guided steps using Lyzr, OpenRouter, and Gemini.
 
-![AgentForge](https://img.shields.io/badge/AgentForge-v2.0-4F8EF7?style=for-the-badge&logo=robot&logoColor=white)
+![AgentForge](https://img.shields.io/badge/AgentForge-4F8EF7?style=for-the-badge&logo=robot&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)
 ![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Tests](https://img.shields.io/badge/E2E%20Tests-13%2F13%20Passing-00E5A0?style=for-the-badge)
