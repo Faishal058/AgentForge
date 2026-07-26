@@ -147,7 +147,7 @@ export default function StepNavigation({ currentStep, onSelectStep, maxVisitedSt
                     <span
                       className="relative z-10"
                       style={{
-                        color: isActive || isCompleted ? "white" : "#4A6080",
+                        color: isActive || isCompleted ? "white" : "#CBD5E1",
                         fontSize: 13,
                         fontWeight: 700,
                       }}
@@ -163,13 +163,13 @@ export default function StepNavigation({ currentStep, onSelectStep, maxVisitedSt
                   </div>
 
                   {/* Label — only shown for active step on mobile, always on desktop */}
-                  <div className={`hidden sm:flex flex-col gap-0.5 ${isActive ? "" : "opacity-60 group-hover:opacity-100 transition-opacity"}`}>
+                  <div className={`hidden sm:flex flex-col gap-0.5 ${isActive ? "" : "opacity-85 group-hover:opacity-100 transition-opacity"}`}>
                     <span
                       className="text-xs font-semibold leading-none transition-colors"
                       style={{
-                        color: isActive ? "#4F8EF7" : isCompleted ? "#00E5A0" : "#4A6080",
+                        color: isActive ? "#60A5FA" : isCompleted ? "#34D399" : "#CBD5E1",
                         fontFamily: "'Outfit', sans-serif",
-                        fontSize: 11,
+                        fontSize: 12,
                         textShadow: isActive ? "0 0 10px rgba(79,142,247,0.5)" : "none",
                       }}
                     >
@@ -177,10 +177,10 @@ export default function StepNavigation({ currentStep, onSelectStep, maxVisitedSt
                     </span>
                     {isActive && (
                       <span
-                        className="text-[9px] leading-none"
-                        style={{ color: "#4A6080", fontFamily: "'JetBrains Mono', monospace" }}
+                        className="text-[9px] leading-none font-bold"
+                        style={{ color: "#A5B4FC", fontFamily: "'JetBrains Mono', monospace" }}
                       >
-                        active
+                        ACTIVE
                       </span>
                     )}
                   </div>
@@ -188,7 +188,7 @@ export default function StepNavigation({ currentStep, onSelectStep, maxVisitedSt
 
                 {/* Connector */}
                 {idx < WIZARD_STEPS.length - 1 && (
-                  <div className="flex-1 mx-2 h-px overflow-hidden" style={{ background: "#0D1B2E" }}>
+                  <div className="flex-1 mx-2 h-px overflow-hidden" style={{ background: "#1E293B" }}>
                     <div
                       className="h-full transition-all duration-700 ease-out"
                       style={{
@@ -210,23 +210,23 @@ export default function StepNavigation({ currentStep, onSelectStep, maxVisitedSt
         <div className="mt-3 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div
-              className="px-2 py-0.5 rounded"
+              className="px-2 py-0.5 rounded font-bold"
               style={{
-                background: "rgba(79,142,247,0.1)",
-                border: "1px solid rgba(79,142,247,0.25)",
+                background: "rgba(79,142,247,0.15)",
+                border: "1px solid rgba(79,142,247,0.4)",
                 fontFamily: "'JetBrains Mono', monospace",
-                fontSize: 9,
-                color: "#4F8EF7",
+                fontSize: 10,
+                color: "#60A5FA",
                 letterSpacing: "0.08em",
               }}
             >
               STEP {currentStep}/{WIZARD_STEPS.length}
             </div>
-            <span className="text-xs font-semibold" style={{ color: "#CDD9F0", fontFamily: "'Outfit', sans-serif" }}>
+            <span className="text-xs font-bold" style={{ color: "#F8FAFC", fontFamily: "'Outfit', sans-serif" }}>
               {activeStep?.label}
             </span>
-            <ChevronRight className="w-3 h-3" style={{ color: "#1D2D47" }} />
-            <span className="text-xs" style={{ color: "#4A6080" }}>
+            <ChevronRight className="w-3.5 h-3.5" style={{ color: "#64748B" }} />
+            <span className="text-xs font-medium" style={{ color: "#CBD5E1" }}>
               {activeStep?.description}
             </span>
           </div>

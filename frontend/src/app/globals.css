@@ -16,10 +16,10 @@
   --border-color:   #162035;
   --border-mid:     #1D2D47;
   --border-focus:   #4F8EF7;
-  --text-main:      #CDD9F0;
-  --text-bright:    #E8F0FF;
-  --text-muted:     #4A6080;
-  --text-dim:       #2A3F5A;
+  --text-main:      #E2E8F0;
+  --text-bright:    #FFFFFF;
+  --text-muted:     #A0AEC0;
+  --text-dim:       #718096;
 
   /* Neon accent palette */
   --cyan:           #00D4FF;

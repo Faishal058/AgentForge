@@ -114,7 +114,7 @@ function CyberDropdown({
         style={{
           background: "#09100E",
           border: open ? "1px solid rgba(0,212,255,0.5)" : "1px solid #1D2D47",
-          color: selected ? "#CDD9F0" : "#4A6080",
+          color: selected ? "#CDD9F0" : "#A0AEC0",
           boxShadow: open ? "0 0 16px rgba(0,212,255,0.1)" : "none",
           fontFamily: "'Inter', sans-serif",
         }}
@@ -130,7 +130,7 @@ function CyberDropdown({
           )}
         </span>
         <ChevronDown className={`w-3.5 h-3.5 shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
-          style={{ color: open ? "#00D4FF" : "#4A6080" }} />
+          style={{ color: open ? "#00D4FF" : "#A0AEC0" }} />
       </button>
 
       {open && (
@@ -156,7 +156,7 @@ function CyberDropdown({
                 <span className="truncate">{opt.label}</span>
               </span>
               <span className="flex items-center gap-1.5 shrink-0">
-                {opt.note && <span className="text-[9px]" style={{ color: "#4A6080", fontFamily: "'JetBrains Mono', monospace" }}>{opt.note}</span>}
+                {opt.note && <span className="text-[9px]" style={{ color: "#A0AEC0", fontFamily: "'JetBrains Mono', monospace" }}>{opt.note}</span>}
                 {opt.id === value && <Check className="w-3 h-3 text-cyan-400" />}
               </span>
             </button>
@@ -623,7 +623,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                 v2.0
               </span>
             </div>
-            <p className="text-[10px]" style={{ color: "#3A5070", fontFamily: "'JetBrains Mono', monospace" }}>
+            <p className="text-[10px]" style={{ color: "#94A3B8", fontFamily: "'JetBrains Mono', monospace" }}>
               AI Agent Builder — Lyzr · OpenRouter · Gemini
             </p>
           </div>
@@ -636,7 +636,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
           <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs"
             style={{ background: inputBg, borderColor: border }}>
             {backendOnline === null ? (
-              <><span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" /><span style={{ color: "#4A6080" }}>Connecting…</span></>
+              <><span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" /><span style={{ color: "#A0AEC0" }}>Connecting…</span></>
             ) : backendOnline ? (
               <><Wifi className="w-3.5 h-3.5" style={{ color: "#00E5A0" }} /><span style={{ color: "#00E5A0" }} className="font-bold">Online</span></>
             ) : (
@@ -671,7 +671,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                 <h2 className="text-2xl font-black" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>
                   Choose Your Agent Template
                 </h2>
-                <p className="text-sm mt-1" style={{ color: "#4A6080" }}>
+                <p className="text-sm mt-1" style={{ color: "#A0AEC0" }}>
                   Select a production-ready boilerplate — fully customizable in the next steps.
                 </p>
               </div>
@@ -688,7 +688,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   style={{
                     background: categoryFilter === cat ? "rgba(79,142,247,0.15)" : "transparent",
                     border: `1px solid ${categoryFilter === cat ? "rgba(79,142,247,0.4)" : border}`,
-                    color: categoryFilter === cat ? "#4F8EF7" : "#4A6080",
+                    color: categoryFilter === cat ? "#4F8EF7" : "#A0AEC0",
                     fontFamily: "'JetBrains Mono', monospace",
                   }}>
                   {cat}
@@ -699,7 +699,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
             {/* Template Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {filteredTemplates.length === 0 && (
-                <div className="col-span-2 text-center py-16" style={{ color: "#3A5070" }}>
+                <div className="col-span-2 text-center py-16" style={{ color: "#94A3B8" }}>
                   <Binary className="w-10 h-10 mx-auto mb-3 opacity-30" />
                   <p className="font-mono text-sm">Loading templates from backend…</p>
                 </div>
@@ -729,7 +729,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                         {tpl.category}
                       </span>
                       <span className="text-[10px] font-mono px-2 py-0.5 rounded"
-                        style={{ background: inputBg, color: "#4A6080", border: `1px solid ${border}` }}>
+                        style={{ background: inputBg, color: "#A0AEC0", border: `1px solid ${border}` }}>
                         {tpl.model}
                       </span>
                     </div>
@@ -737,17 +737,17 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                     <h3 className="text-base font-bold mb-1" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>
                       {tpl.name}
                     </h3>
-                    <p className="text-xs leading-relaxed mb-3" style={{ color: "#4A6080" }}>{tpl.description}</p>
+                    <p className="text-xs leading-relaxed mb-3" style={{ color: "#A0AEC0" }}>{tpl.description}</p>
 
                     <div className="p-3 rounded-xl text-xs space-y-1" style={{ background: inputBg, border: `1px solid ${border}` }}>
                       <div className="font-semibold" style={{ color: "#4F8EF7" }}>
                         Persona: <span style={{ color: "#CDD9F0", fontWeight: 400 }}>{tpl.role}</span>
                       </div>
-                      <div className="truncate" style={{ color: "#4A6080" }}>Goal: {tpl.goal}</div>
+                      <div className="truncate" style={{ color: "#A0AEC0" }}>Goal: {tpl.goal}</div>
                     </div>
 
                     <div className="mt-3 flex items-center justify-between text-xs">
-                      <span style={{ color: "#4A6080", fontFamily: "'JetBrains Mono', monospace" }}>
+                      <span style={{ color: "#A0AEC0", fontFamily: "'JetBrains Mono', monospace" }}>
                         {tpl.tools.slice(0, 3).join(" · ")}{tpl.tools.length > 3 ? ` +${tpl.tools.length - 3}` : ""}
                       </span>
                       <span className="font-mono" style={{ color: "#4F8EF7" }}>temp:{tpl.temperature}</span>
@@ -767,7 +767,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
             <div>
               <div className="flex items-center gap-2 mb-1"><span className="section-label">step_02</span><div className="neon-hr flex-1" /></div>
               <h2 className="text-2xl font-black" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>Configure Your Agent</h2>
-              <p className="text-sm mt-1" style={{ color: "#4A6080" }}>Define identity, system prompt, model provider and temperature.</p>
+              <p className="text-sm mt-1" style={{ color: "#A0AEC0" }}>Define identity, system prompt, model provider and temperature.</p>
             </div>
 
             <div className="rounded-2xl border p-6 space-y-5" style={{ background: cardBg, borderColor: border }}>
@@ -826,7 +826,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                     className="w-full h-1.5 rounded-full appearance-none cursor-pointer"
                     style={{ accentColor: "#4F8EF7", background: `linear-gradient(to right, #4F8EF7 ${temperature * 100}%, #0D1B2E ${temperature * 100}%)` }} />
                 </div>
-                <div className="flex justify-between text-[10px] font-mono" style={{ color: "#3A5070" }}>
+                <div className="flex justify-between text-[10px] font-mono" style={{ color: "#94A3B8" }}>
                   <span>0.0 — Precise</span><span>0.5 — Balanced</span><span>1.0 — Creative</span>
                 </div>
               </div>
@@ -851,7 +851,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
             <div>
               <div className="flex items-center gap-2 mb-1"><span className="section-label">step_03</span><div className="neon-hr flex-1" /></div>
               <h2 className="text-2xl font-black" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>Knowledge Base & Tools</h2>
-              <p className="text-sm mt-1" style={{ color: "#4A6080" }}>Add reference documents and connect tool integrations.</p>
+              <p className="text-sm mt-1" style={{ color: "#A0AEC0" }}>Add reference documents and connect tool integrations.</p>
             </div>
 
             {/* Knowledge Panel */}
@@ -872,7 +872,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   }} />
                 <UploadCloud className="w-8 h-8 mb-2" style={{ color: "#4F8EF7" }} />
                 <p className="text-sm font-semibold" style={{ color: "#CDD9F0" }}>Drop files here or click to upload</p>
-                <p className="text-xs mt-1" style={{ color: "#4A6080" }}>PDF, DOCX, TXT, JSON — max 25 MB each</p>
+                <p className="text-xs mt-1" style={{ color: "#A0AEC0" }}>PDF, DOCX, TXT, JSON — max 25 MB each</p>
               </label>
 
               {ragFiles.length > 0 && (
@@ -883,10 +883,10 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                       <div className="flex items-center gap-2">
                         <FileText className="w-4 h-4" style={{ color: "#4F8EF7" }} />
                         <span className="font-medium" style={{ color: "#CDD9F0" }}>{f.name}</span>
-                        <span style={{ color: "#4A6080", fontFamily: "'JetBrains Mono', monospace" }}>{f.size}</span>
+                        <span style={{ color: "#A0AEC0", fontFamily: "'JetBrains Mono', monospace" }}>{f.size}</span>
                       </div>
                       <button onClick={() => setRagFiles(p => p.filter((_, j) => j !== i))}
-                        className="p-1 rounded hover:text-rose-400 transition-colors" style={{ color: "#4A6080" }}>
+                        className="p-1 rounded hover:text-rose-400 transition-colors" style={{ color: "#A0AEC0" }}>
                         <Trash2 className="w-3.5 h-3.5" />
                       </button>
                     </div>
@@ -900,7 +900,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   <div className="relative">
                     <input type="url" value={websiteUrl} onChange={e => setWebsiteUrl(e.target.value)}
                       className="af-input w-full pl-4 pr-10 py-2.5 text-xs font-mono" placeholder="https://docs.mycompany.com" />
-                    <Globe className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2" style={{ color: "#4A6080" }} />
+                    <Globe className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2" style={{ color: "#A0AEC0" }} />
                   </div>
                 </div>
                 <div className="space-y-1.5">
@@ -908,7 +908,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   <div className="relative">
                     <input type="url" value={githubRepo} onChange={e => setGithubRepo(e.target.value)}
                       className="af-input w-full pl-4 pr-10 py-2.5 text-xs font-mono" placeholder="https://github.com/org/repo" />
-                    <Github className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2" style={{ color: "#4A6080" }} />
+                    <Github className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2" style={{ color: "#A0AEC0" }} />
                   </div>
                 </div>
               </div>
@@ -933,7 +933,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                       <span className="text-2xl">{tool.icon}</span>
                       <div className="flex-1 min-w-0">
                         <div className="text-sm font-semibold" style={{ color: "#CDD9F0" }}>{tool.label}</div>
-                        <div className="text-[11px] truncate" style={{ color: "#4A6080" }}>{tool.desc}</div>
+                        <div className="text-[11px] truncate" style={{ color: "#A0AEC0" }}>{tool.desc}</div>
                       </div>
                       <ToggleSwitch checked={isOn} onChange={() => setEnabledTools(p => ({ ...p, [tool.id]: !p[tool.id] }))} />
                     </div>
@@ -964,7 +964,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                 <h2 className="text-2xl font-black" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>
                   Code & Specification Boilerplate
                 </h2>
-                <p className="text-sm mt-1" style={{ color: "#4A6080" }}>
+                <p className="text-sm mt-1" style={{ color: "#A0AEC0" }}>
                   Auto-generated Python DSL — inspect, edit, and validate before building.
                 </p>
               </div>
@@ -976,7 +976,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   style={{
                     background: isEditMode ? "rgba(255,176,32,0.1)" : inputBg,
                     borderColor: isEditMode ? "rgba(255,176,32,0.4)" : border,
-                    color: isEditMode ? "#FFB020" : "#4A6080",
+                    color: isEditMode ? "#FFB020" : "#A0AEC0",
                     fontFamily: "'JetBrains Mono', monospace",
                   }}>
                   {isEditMode ? <Edit3 className="w-3.5 h-3.5" /> : <Lock className="w-3.5 h-3.5" />}
@@ -1018,7 +1018,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
               <div className="flex items-center gap-2 mb-3">
                 <Sliders className="w-4 h-4" style={{ color: "#4F8EF7" }} />
                 <span className="text-xs font-bold" style={{ color: "#CDD9F0", fontFamily: "'Outfit', sans-serif" }}>Live Code Modifiers</span>
-                <span className="ml-auto text-[10px] font-mono" style={{ color: "#3A5070" }}>changes update code in real-time</span>
+                <span className="ml-auto text-[10px] font-mono" style={{ color: "#94A3B8" }}>changes update code in real-time</span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -1108,7 +1108,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                     className="px-3 py-2 text-[11px] font-mono border-b-2 transition-all"
                     style={{
                       borderColor: selectedFileView === f.id ? "#4F8EF7" : "transparent",
-                      color: selectedFileView === f.id ? "#4F8EF7" : "#3A5070",
+                      color: selectedFileView === f.id ? "#4F8EF7" : "#94A3B8",
                       background: "transparent",
                     }}>
                     {f.label}
@@ -1161,7 +1161,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   style={{
                     background: "#030507",
                     fontFamily: "'JetBrains Mono', monospace",
-                    color: isEditMode && selectedFileView === "python" ? "#7DD3FC" : "#4A6080",
+                    color: isEditMode && selectedFileView === "python" ? "#7DD3FC" : "#A0AEC0",
                   }} />
               </div>
             </div>
@@ -1190,7 +1190,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
               <h2 className="text-2xl font-black" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>
                 {buildCompleted ? "🎉 Build Complete!" : "Building Your Agent…"}
               </h2>
-              <p className="text-sm mt-1" style={{ color: "#4A6080" }}>
+              <p className="text-sm mt-1" style={{ color: "#A0AEC0" }}>
                 {buildCompleted
                   ? `${agentName} has been compiled and deployed to the cloud.`
                   : "Compiling specification, embedding knowledge, and deploying to infrastructure."}
@@ -1213,7 +1213,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
               <TerminalHeader title="build.log" badge={isBuilding ? "RUNNING" : buildCompleted ? "SUCCESS" : "IDLE"} />
               <div className="p-4 space-y-1.5 font-mono text-xs min-h-[120px]">
                 {buildLogs.length === 0 && (
-                  <div className="flex items-center gap-2" style={{ color: "#3A5070" }}>
+                  <div className="flex items-center gap-2" style={{ color: "#94A3B8" }}>
                     <span className="animate-terminal-blink">█</span>
                     <span>waiting for build process…</span>
                   </div>
@@ -1230,7 +1230,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                     <span>{log.text}</span>
                   </div>
                 ))}
-                {isBuilding && <div className="flex items-center gap-1" style={{ color: "#3A5070" }}><span className="animate-terminal-blink">█</span></div>}
+                {isBuilding && <div className="flex items-center gap-1" style={{ color: "#94A3B8" }}><span className="animate-terminal-blink">█</span></div>}
               </div>
             </div>
 
@@ -1243,7 +1243,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                 cursor: "pointer",
               } : {
                 background: "#0D1B2E",
-                color: "#3A5070",
+                color: "#94A3B8",
                 cursor: "not-allowed",
                 opacity: 0.4,
               }}>
@@ -1263,7 +1263,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
               <div>
                 <div className="flex items-center gap-2 mb-1"><span className="section-label">step_06</span><div className="neon-hr flex-1" /></div>
                 <h2 className="text-2xl font-black" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>Test & Launch</h2>
-                <p className="text-sm mt-1" style={{ color: "#4A6080" }}>
+                <p className="text-sm mt-1" style={{ color: "#A0AEC0" }}>
                   Chat with your live agent, run E2E tests, and deploy to production.
                 </p>
               </div>
@@ -1323,7 +1323,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                       {deploymentResult?.agentId || "af_agent_active"}
                     </span>
                   </div>
-                  <div className="text-xs mt-0.5" style={{ color: "#4A6080" }}>
+                  <div className="text-xs mt-0.5" style={{ color: "#A0AEC0" }}>
                     <span style={{ color: "#00E5A0", fontFamily: "'JetBrains Mono', monospace", fontWeight: 600 }}>
                       {deploymentResult?.environment || "Active & Live"}
                     </span>
@@ -1358,10 +1358,10 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                           {msg.text}
                         </div>
                         <div className={`text-[10px] flex items-center gap-1 font-mono ${msg.sender === "user" ? "justify-end" : ""}`}
-                          style={{ color: "#3A5070" }}>
+                          style={{ color: "#94A3B8" }}>
                           {msg.time}
                           {msg.source && <span className="px-1.5 py-0.5 rounded"
-                            style={{ background: "#0A1020", border: "1px solid #1D2D47", color: "#4A6080" }}>{msg.source}</span>}
+                            style={{ background: "#0A1020", border: "1px solid #1D2D47", color: "#A0AEC0" }}>{msg.source}</span>}
                         </div>
                       </div>
                     </div>
@@ -1386,18 +1386,18 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                 {/* Prompt suggestions */}
                 <div className="px-3 py-2 border-t flex items-center gap-1.5 overflow-x-auto"
                   style={{ background: "#030507", borderColor: "#0D1825" }}>
-                  <span className="text-[10px] font-mono shrink-0" style={{ color: "#3A5070" }}>try:</span>
+                  <span className="text-[10px] font-mono shrink-0" style={{ color: "#94A3B8" }}>try:</span>
                   {PROMPT_SUGGESTIONS.map((p, idx) => (
                     <button key={idx} onClick={() => handleSendMessage(p)}
                       className="px-2.5 py-1 rounded-lg text-[10px] whitespace-nowrap transition-all font-mono"
-                      style={{ background: inputBg, border: `1px solid ${border}`, color: "#4A6080" }}
+                      style={{ background: inputBg, border: `1px solid ${border}`, color: "#A0AEC0" }}
                       onMouseEnter={e => {
                         e.currentTarget.style.borderColor = "rgba(0,212,255,0.4)";
                         e.currentTarget.style.color = "#00D4FF";
                       }}
                       onMouseLeave={e => {
                         e.currentTarget.style.borderColor = border;
-                        e.currentTarget.style.color = "#4A6080";
+                        e.currentTarget.style.color = "#A0AEC0";
                       }}>
                       {p}
                     </button>
@@ -1425,11 +1425,11 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                 <div className="terminal-header justify-between">
                   <div className="flex items-center gap-2">
                     <div className="terminal-dot red" /><div className="terminal-dot yellow" /><div className="terminal-dot green" />
-                    <span className="ml-2 text-xs font-mono" style={{ color: "#3A5070" }}>api.snippets</span>
+                    <span className="ml-2 text-xs font-mono" style={{ color: "#94A3B8" }}>api.snippets</span>
                   </div>
                   <button onClick={() => { navigator.clipboard.writeText(deploymentResult?.curlSnippet || ""); setCopiedSnippet(true); setTimeout(() => setCopiedSnippet(false), 2000); }}
                     className="px-2.5 py-1 rounded text-[11px] flex items-center gap-1 font-mono transition-colors"
-                    style={{ background: "#0D1B2E", color: "#4A6080", border: "1px solid #162035" }}>
+                    style={{ background: "#0D1B2E", color: "#A0AEC0", border: "1px solid #162035" }}>
                     {copiedSnippet ? <Check className="w-3 h-3 text-emerald-400" /> : <Copy className="w-3 h-3" />}
                     {copiedSnippet ? "copied!" : "copy"}
                   </button>
@@ -1462,7 +1462,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   <h3 className="text-base font-black flex items-center gap-2" style={{ color: "#E8F0FF", fontFamily: "'Outfit', sans-serif" }}>
                     <MonitorDot className="w-5 h-5" style={{ color: "#00E5A0" }} /> Live Deployment & Integrations
                   </h3>
-                  <p className="text-xs mt-0.5" style={{ color: "#4A6080" }}>
+                  <p className="text-xs mt-0.5" style={{ color: "#A0AEC0" }}>
                     Embed into websites, export as Docker, or deploy to cloud platforms.
                   </p>
                 </div>
@@ -1486,7 +1486,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                       {embedCopied ? "copied!" : "copy"}
                     </button>
                   </div>
-                  <p className="text-[11px]" style={{ color: "#4A6080" }}>Paste into any webpage for a floating chat widget.</p>
+                  <p className="text-[11px]" style={{ color: "#A0AEC0" }}>Paste into any webpage for a floating chat widget.</p>
                   <pre className="p-2.5 rounded-lg text-[10px] font-mono leading-relaxed overflow-x-auto"
                     style={{ background: "#030507", border: "1px solid #0D1825", color: "#4F8EF7" }}>
                     {webWidgetScript}
@@ -1498,7 +1498,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   <span className="text-xs font-bold flex items-center gap-1.5" style={{ color: "#CDD9F0" }}>
                     <Box className="w-4 h-4" style={{ color: "#00E5A0" }} /> Docker Package
                   </span>
-                  <p className="text-[11px]" style={{ color: "#4A6080" }}>Download a Dockerfile & docker-compose stack for self-hosting.</p>
+                  <p className="text-[11px]" style={{ color: "#A0AEC0" }}>Download a Dockerfile & docker-compose stack for self-hosting.</p>
                   <button onClick={() => {
                     const dockerfile = `FROM node:18-alpine\nWORKDIR /app\nCOPY package*.json ./\nRUN npm install --production\nCOPY . .\nEXPOSE 5000\nENV NODE_ENV=production\nCMD ["node", "src/index.js"]`;
                     const blob = new Blob([dockerfile], { type: "text/plain" });
@@ -1518,7 +1518,7 @@ curl -X POST "https://agent-prod.studio.lyzr.ai/v3/inference/chat/" \\
                   <span className="text-xs font-bold flex items-center gap-1.5" style={{ color: "#CDD9F0" }}>
                     <Share2 className="w-4 h-4" style={{ color: "#A855F7" }} /> 1-Click Deploy
                   </span>
-                  <p className="text-[11px]" style={{ color: "#4A6080" }}>Deploy instantly to cloud serverless platforms.</p>
+                  <p className="text-[11px]" style={{ color: "#A0AEC0" }}>Deploy instantly to cloud serverless platforms.</p>
                   <div className="grid grid-cols-2 gap-2">
                     <a href="https://vercel.com/new" target="_blank" rel="noreferrer"
                       className="py-2 px-3 rounded-lg text-[11px] font-bold text-center font-mono transition-colors block"
